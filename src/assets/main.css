@@ -1,0 +1,65 @@
+/* main.css — 全域基礎樣式（元件專屬樣式各自寫在 .vue 的 <style scoped>） */
+
+:root {
+  --bg: #f7f8fa;
+  --card: #ffffff;
+  --ink: #1a1f2e;
+  --ink-soft: #556072;
+  --line: #e4e8ef;
+  --brand: #2f8f6f;
+  --brand-soft: #eaf5f0;
+  --warn: #d97706;
+  --danger: #b3261e;
+  --danger-soft: #fdecea;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #app {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: -apple-system, "PingFang TC", "Noto Sans TC", "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.5;
+  -webkit-tap-highlight-color: transparent; /* 手機點按時不要有藍框閃一下 */
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 14px;
+}
+
+.page {
+  padding: 16px;
+  min-height: 100vh;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.error {
+  background: var(--danger-soft);
+  color: var(--danger);
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--ink-soft);
+}
